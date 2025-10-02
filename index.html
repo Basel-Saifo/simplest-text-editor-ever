@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="edit-ops">
+            <button class="ops ita-bod-g1" id="bold" value="font-weight: bold;"><i class="ri-bold"></i></button>
+            <button class="ops ita-bod-g1" id="italic"><i class="ri-italic"></i></button>
+            <button class="ops sub-sup-g2" id="subscript"><i class="ri-subscript"></i></button>
+            <button class="ops sub-sup-g2" id="superscript"><i class="ri-superscript"></i></button>
+            <button class="ops g3-style" id="back"><i class="ri-arrow-go-back-line"></i></button>
+            <button class="ops g3-style" id="forward"><i class="ri-arrow-go-forward-line"></i></button>
+            <button class="ops lister" id="ordered"><i class="ri-list-ordered"></i></button>
+            <button class="ops lister" id="unordered"><i class="ri-list-unordered"></i></button>
+            <button class="ops align-texter g5-activated" id="left"><i class="ri-align-left"></i></button>
+            <button class="ops align-texter" id="center"><i class="ri-align-center"></i></button>
+            <button class="ops align-texter" id="right"><i class="ri-align-right"></i></button>
+            <select name="font-size-choser" id="font-size-choser">
+                <option value="16">16</option>
+                <option value="24">24</option>
+                <option value="28">28</option>
+                <option value="30">30</option>
+                <option value="32">32</option>
+                <option value="34">34</option>
+                <option value="36">36</option>
+            </select>
+            <div class="text-color">
+                <input type="color" name="text-color" id="text-color">
+                <span>Text Color</span>
+            </div>
+            </div>
+        <div class="typing-area">
+            <textarea name="typing-area" id="typing-area"></textarea>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
